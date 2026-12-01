@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<title>书签主页</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="topbar">
+      <h1>书签主页</h1>
+      <div class="meta" id="meta">加载中…</div>
+    </div>
+    <div class="btn-bar">
+      <button id="openFileBtn">打开 bookmarks.json</button>
+      <button id="btnNew">新建</button>
+      <button id="btnModify">修改</button>
+      <button id="btnSort">排序</button>
+      <button id="saveOriginBtn" class="hidden">保存回原文件</button>
+      <button id="exportBtn">导出备份 JSON</button>
+      <span class="status-text" id="statusText">只读模式</span>
+    </div>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input id="search" type="text" placeholder="搜索书签（名称或网址）…" autocomplete="off">
+      <span class="kbd">/</span>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer>修改 bookmarks.json 后刷新本页即可生效 · 右上角小圆点 = 需代理访问</footer>
+</div>
+
+<!-- 新增 / 编辑书签 -->
+<div class="modal-overlay hidden" id="modalOverlay">
+  <div class="modal">
+    <h3 id="modalTitle">新增书签</h3>
+    <div class="modal-field">
+      <label>分组名称</label>
+      <input id="mGroup" placeholder="例如 AI对话" autocomplete="off">
+    </div>
+    <div class="modal-field">
+      <label>书签名称</label>
+      <input id="mName" placeholder="显示名称" autocomplete="off">
+    </div>
+    <div class="modal-field">
+      <label>URL</label>
+      <input id="mUrl" placeholder="https://xxx" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="modal-field">
+      <label>备注（可选）</label>
+        <textarea id="mNote" rows="2" placeholder="例如：登录方式、用途、注意事项…"></textarea>
+    </div>
+    <label class="checkbox-wrap" for="mIsBlocked">
+      <input type="checkbox" id="mIsBlocked">
+      <span>需代理访问</span>
+      <span class="hint">右上角将显示小圆点</span>
+    </label>
+    <div class="modal-actions">
+      <button id="modalCancelBtn">取消</button>
+      <button id="modalSaveBtn" class="active">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 重命名分组 -->
+<div class="modal-overlay hidden" id="groupRenameOverlay">
+  <div class="modal">
+    <h3>重命名分组</h3>
+    <div class="modal-field">
+      <label>新分组名称</label>
+      <input id="inpNewGroupName" placeholder="输入分组名称" autocomplete="off">
+    </div>
+    <div class="modal-actions">
+      <button id="groupRenameCancel">取消</button>
+      <button id="groupRenameSave" class="active">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- 跟随鼠标箭头 -->
+<div class="float-arrow hidden" id="floatArrow">➤</div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

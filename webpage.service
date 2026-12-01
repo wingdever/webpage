@@ -1,0 +1,11 @@
+[Unit]
+Description=Bookmark Static Homepage darkhttpd
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/darkhttpd %h/Projects/webpage --port 8080 --addr 127.0.0.1
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

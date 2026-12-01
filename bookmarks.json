@@ -1,0 +1,496 @@
+[
+  {
+    "group": "AI对话",
+    "items": [
+      {
+        "name": "DeepSeek Chat",
+        "url": "https://chat.deepseek.com/"
+      },
+      {
+        "name": "字节豆包",
+        "url": "https://www.doubao.com/"
+      },
+      {
+        "name": "腾讯混元(元宝)",
+        "url": "https://yuanbao.tencent.com/"
+      },
+      {
+        "name": "阿里通义千问",
+        "url": "https://tongyi.aliyun.com/qianwen/"
+      },
+      {
+        "name": "百度文心一言",
+        "url": "https://yiyan.baidu.com/"
+      },
+      {
+        "name": "美团龙猫",
+        "url": "https://longcat.ai/"
+      },
+      {
+        "name": "小米MiMo",
+        "url": "https://aistudio.xiaomimimo.com/"
+      },
+      {
+        "name": "智谱清言(GLM)",
+        "url": "https://chatglm.cn/"
+      },
+      {
+        "name": "MiniMax",
+        "url": "https://agent.minimaxi.com/"
+      },
+      {
+        "name": "Kimi",
+        "url": "https://kimi.moonshot.cn/"
+      },
+      {
+        "name": "天工AI",
+        "url": "https://search.tiangong.cn/"
+      },
+      {
+        "name": "Copilot",
+        "url": "https://copilot.microsoft.com/",
+        "isBlocked": true
+      },
+      {
+        "name": "ChatGPT",
+        "url": "https://chat.openai.com/",
+        "isBlocked": true
+      }
+    ]
+  },
+  {
+    "group": "AI平台",
+    "items": [
+      {
+        "name": "DeepSeek 开放平台",
+        "url": "https://platform.deepseek.com/usage"
+      },
+      {
+        "name": "小智控制台",
+        "url": "https://xiaozhi.me/console/agents"
+      },
+      {
+        "name": "阶跃星辰",
+        "url": "https://platform.stepfun.com/"
+      },
+      {
+        "name": "opencode",
+        "url": "https://opencode.ai"
+      },
+      {
+        "name": "Multica",
+        "url": "https://multica.ai/docs/zh",
+        "note": "人机协同交互平台"
+      },
+      {
+        "name": "Google AI Studio",
+        "url": "https://aistudio.google.com/prompts/new_chat",
+        "isBlocked": true
+      },
+      {
+        "name": "openrouter",
+        "url": "https://openrouter.ai/"
+      },
+      {
+        "name": "讯飞星辰",
+        "url": "https://maas.xfyun.cn/"
+      },
+      {
+        "name": "七牛云",
+        "url": "https://portal.qiniu.com/ai-inference/model"
+      },
+      {
+        "name": "Cerebras OpenAI OSS",
+        "url": "https://inference-docs.cerebras.ai/models/openai-oss",
+        "isBlocked": true
+      }
+    ]
+  },
+  {
+    "group": "文生图",
+    "items": [
+      {
+        "name": "miora",
+        "url": "https://miora.design/"
+      },
+      {
+        "name": "豆包AI生图",
+        "url": "https://www.doubao.com/chat/create-image"
+      },
+      {
+        "name": "Leonardo",
+        "url": "https://leonardo.ai",
+        "isBlocked": true
+      },
+      {
+        "name": "Craiyon(DALL-E mini)",
+        "url": "https://www.craiyon.com",
+        "isBlocked": true
+      },
+      {
+        "name": "Recraft",
+        "url": "https://www.recraft.ai",
+        "isBlocked": true
+      },
+      {
+        "name": "playground AI",
+        "url": "https://playgroundai.com/",
+        "isBlocked": true
+      },
+      {
+        "name": "智象未来",
+        "url": "https://hidreamai.com"
+      },
+      {
+        "name": "Adobe Firefly",
+        "url": "https://firefly.adobe.com",
+        "isBlocked": true
+      },
+      {
+        "name": "svg编辑器",
+        "url": "http://127.0.0.1:8080/svg_editor.html"
+      }
+    ]
+  },
+  {
+    "group": "开发与工具",
+    "items": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/"
+      },
+      {
+        "name": "PythonAnywhere",
+        "url": "https://www.pythonanywhere.com/"
+      },
+      {
+        "name": "uHTTPd 入门学习",
+        "url": "https://github.com/cyysu/uhttpd/tree/master"
+      },
+      {
+        "name": "Web Serial Debug",
+        "url": "https://itldg.gitee.io/web-serial-debug/"
+      },
+      {
+        "name": "Google 翻译",
+        "url": "https://translate.google.com/"
+      },
+      {
+        "name": "v2rayA",
+        "url": "http://localhost:2017/"
+      },
+      {
+        "name": "阿里云 ECS",
+        "url": "https://ecs.console.aliyun.com/server/region/cn-shenzhen#/"
+      },
+      {
+        "name": "OFTC Web IRC",
+        "url": "https://webchat.oftc.net/#openwrt-devel"
+      },
+      {
+        "name": "次元云梯子",
+        "url": "https://ciyydoor.men/"
+      },
+      {
+        "name": "sysmgr",
+        "url": "http://127.0.0.1:5180/",
+        "note": "系统管理"
+      },
+      {
+        "name": "WPS 365",
+        "url": "https://www.kdocs.cn/latest"
+      }
+    ]
+  },
+  {
+    "group": "内容与阅读",
+    "items": [
+      {
+        "name": "樱花动漫",
+        "url": "https://yhak.cc/"
+      },
+      {
+        "name": "知乎",
+        "url": "https://www.zhihu.com/"
+      },
+      {
+        "name": "微信读书",
+        "url": "https://weread.qq.com/"
+      },
+      {
+        "name": "哔哩哔哩",
+        "url": "https://t.bilibili.com/"
+      },
+      {
+        "name": "知识星球",
+        "url": "https://wx.zsxq.com/dweb2/index/group/28885882814441"
+      },
+      {
+        "name": "科学网博客",
+        "url": "https://blog.sciencenet.cn/blog.php"
+      },
+      {
+        "name": "CCTV 直播",
+        "url": "https://tv.cctv.com/live/"
+      },
+      {
+        "name": "QQ 邮箱",
+        "url": "https://mail.qq.com/"
+      },
+      {
+        "name": "ai-agent-book",
+        "url": "https://waylandz.com/ai-agent-book/"
+      },
+      {
+        "name": "追风岛",
+        "url": "https://zhuifengdao.org/user"
+      }
+    ]
+  },
+  {
+    "group": "个人站点",
+    "items": [
+      {
+        "name": "微学术",
+        "url": "https://my.s99s.top/"
+      },
+      {
+        "name": "洛克工具箱",
+        "url": "https://roco.gptvip.chat/"
+      },
+      {
+        "name": "洛克王国孵蛋模拟器",
+        "url": "https://gtjsq.netlify.app/"
+      },
+      {
+        "name": "零抽成外包平台",
+        "url": "https://zerorent.pythonanywhere.com/"
+      },
+      {
+        "name": "技术共产主义",
+        "url": "https://techcommu.pythonanywhere.com/"
+      },
+      {
+        "name": "布晴山公网",
+        "url": "https://blingmountain.pythonanywhere.com/"
+      },
+      {
+        "name": "合作网络 coopnet",
+        "url": "http://182.61.14.89:8080/templates/timer.html"
+      },
+      {
+        "name": "劳动计时",
+        "url": "http://182.61.14.89:8081/templates/timer.html"
+      },
+      {
+        "name": "次元云门户站",
+        "url": "https://ciyydoor.men/"
+      },
+      {
+        "name": "白嫖者联盟",
+        "url": "https://like.gamer520.com/"
+      },
+      {
+        "name": "Steam Workshop Downloader",
+        "url": "https://steamworkshopdownloader.io/"
+      },
+      {
+        "name": "Jellyfin",
+        "url": "http://anlan.site:8096/web/index.html"
+      },
+      {
+        "name": "dsh",
+        "url": "http://127.0.0.1:3080/"
+      },
+      {
+        "name": "书签主页",
+        "url": "http://127.0.0.1:8080/"
+      }
+    ]
+  },
+  {
+    "group": "AI视频生成",
+    "items": [
+      {
+        "name": "即梦AI (Dreamina)",
+        "url": "https://dreamina.capcut.com",
+        "note": "每日免费积分，字节跳动旗下",
+        "isBlocked": true
+      },
+      {
+        "name": "可灵AI (Kling)",
+        "url": "https://klingai.kuaishou.com",
+        "note": "每日66点免费额度，快手旗下"
+      },
+      {
+        "name": "通义万相",
+        "url": "https://tongyi.aliyun.com/wanxiang/",
+        "note": "每日免费15次，10秒1080P无水印"
+      },
+      {
+        "name": "Google Vids (Veo 3.1)",
+        "url": "https://vids.google.com/",
+        "note": "每月免费10条AI高清视频，需Google账号"
+      },
+      {
+        "name": "MiniMax H3 (海螺)",
+        "url": "https://www.minimax.free",
+        "note": "每日免费5条，5秒768P自带声音"
+      },
+      {
+        "name": "Vidu",
+        "url": "https://www.vidu.studio",
+        "note": "每月80免费积分，错峰模式可不限次"
+      },
+      {
+        "name": "Runway",
+        "url": "https://runwayml.com/",
+        "note": "注册送125一次性积分，专业级控制"
+      },
+      {
+        "name": "Pika",
+        "url": "https://pika.art/",
+        "note": "每月80免费积分，480p带水印"
+      },
+      {
+        "name": "PixVerse",
+        "url": "https://app.pixverse.ai/",
+        "note": "每日免费积分，文生/图生视频一站式"
+      },
+      {
+        "name": "Agnes Video Generator",
+        "url": "https://video.lichuanyang.top",
+        "note": "开源完全免费，浏览器直接用无需安装"
+      },
+      {
+        "name": "VideoSOS",
+        "url": "https://videosos.vercel.app/",
+        "note": "开源，内置100+模型，数据本地存储"
+      }
+    ]
+  },
+  {
+    "group": "惠民活动",
+    "items": [
+      {
+        "name": "qoder限时免费to20260930",
+        "url": "https://docs.qoder.cn/events/flashoffer"
+      },
+      {
+        "name": "api日卡",
+        "url": "https://www.mcpgrok.top",
+        "isBlocked": true
+      }
+    ]
+  },
+  {
+    "group": "游戏",
+    "items": [
+      {
+        "name": "游戏发行平台",
+        "url": "https://wakudemo.cn/"
+      }
+    ]
+  },
+  {
+    "group": "Wiki",
+    "items": [
+      {
+        "name": "AI 大模型应用开发学习路线",
+        "url": "https://my.feishu.cn/wiki/PrTRwhm91iWNOdkV0ulcGZIan7g"
+      },
+      {
+        "name": "learn-harness-engineering",
+        "url": "https://walkinglabs.github.io/learn-harness-engineering"
+      },
+      {
+        "name": "deepseek-docs",
+        "url": "https://deepseekdocs.com/"
+      },
+      {
+        "name": "AI Agent 架构模式与实战",
+        "url": "https://waylandz.com/ai-agent-book/"
+      }
+    ]
+  },
+  {
+    "group": "游戏Wiki",
+    "items": [
+      {
+        "name": "洛克对战",
+        "url": "https://rocoshowdown.cn/",
+        "note": "d4fbc93a7f198144915883e4f672acf1"
+      },
+      {
+        "name": "伊布博览会",
+        "url": "https://eeveeexpo.com/"
+      },
+      {
+        "name": "塔塔图鉴",
+        "url": "https://tatadex.org/zh-hant/tatari/"
+      },
+      {
+        "name": "俄罗斯盗版游戏网站",
+        "url": "https://byrutgame.org/"
+      },
+      {
+        "name": "泰拉瑞亚",
+        "url": "https://terraria.wiki.gg/zh/wiki/Terraria_Wiki"
+      }
+    ]
+  },
+  {
+    "group": "免费AI终端",
+    "items": [
+      {
+        "name": "TRAE中国站",
+        "url": "https://www.trae.cn/"
+      },
+      {
+        "name": "workbuddy中国站",
+        "url": "https://www.workbuddy.cn/"
+      },
+      {
+        "name": "CodeBuddy中国站",
+        "url": "https://www.codebuddy.cn/"
+      },
+      {
+        "name": "opencode",
+        "url": "https://opencode.ai/console"
+      },
+      {
+        "name": "mino code",
+        "url": "https://mimo.xiaomi.com/coder"
+      },
+      {
+        "name": "AmdRadeon",
+        "url": "https://developer.amd.com.cn/radeon/tokenfactory"
+      },
+      {
+        "name": "Qoder",
+        "url": "https://qoder.com/"
+      },
+      {
+        "name": "ZCode",
+        "url": "https://zcode.z.ai/"
+      },
+      {
+        "name": "TRAE国际站",
+        "url": "https://www.trae.ai/"
+      }
+    ]
+  },
+  {
+    "group": "新闻",
+    "items": [
+      {
+        "name": "hellogithub",
+        "url": "https://hellogithub.com/"
+      },
+      {
+        "name": "github-trending",
+        "url": "https://trendshift.io/"
+      }
+    ]
+  }
+]
