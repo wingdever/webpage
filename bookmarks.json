@@ -100,6 +100,10 @@
         "url": "https://portal.qiniu.com/ai-inference/model"
       },
       {
+        "name": "硅基流动",
+        "url": "https://cloud.siliconflow.cn/"
+      },
+      {
         "name": "Cerebras OpenAI OSS",
         "url": "https://inference-docs.cerebras.ai/models/openai-oss",
         "isBlocked": true
@@ -490,6 +494,46 @@
       {
         "name": "github-trending",
         "url": "https://trendshift.io/"
+      }
+    ]
+  },
+  {
+    "group": "中转站",
+    "items": [
+      {
+        "name": "AiSpot",
+        "url": "https://index.swj0227.icu/"
+      }
+    ]
+  },
+  {
+    "group": "云程序托管",
+    "items": [
+      {
+        "name": "Pythonanywhere",
+        "url": "https://www.pythonanywhere.com/"
+      },
+      {
+        "name": "Altare",
+        "url": "https://console.altare.gg/"
+      }
+    ]
+  },
+  {
+    "group": "算力平台",
+    "items": [
+      {
+        "name": "彼塔云",
+        "url": "https://www.bitahub.com/"
+      }
+    ]
+  },
+  {
+    "group": "服务器租赁",
+    "items": [
+      {
+        "name": "百度智能云",
+        "url": "https://console.bce.baidu.com"
       }
     ]
   }
