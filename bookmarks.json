@@ -536,5 +536,14 @@
         "url": "https://console.bce.baidu.com"
       }
     ]
+  },
+  {
+    "group": "代码托管平台",
+    "items": [
+      {
+        "name": "gitee",
+        "url": "https://gitee.com"
+      }
+    ]
   }
 ]
